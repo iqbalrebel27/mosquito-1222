@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Your Cat Said Nothing - one line, in the mosquito's own voice."""
+"""Single Tonight - one line, in the mosquito's own voice."""
 
 import os
 
 ENTRY = (
-    "3:08. your cat watched me bite your wrist by the nightstand "
-    "glass and said nothing. good girl."
+    "3:18. your ring's on the dresser, so i bit the pale stripe "
+    "it left on your finger. single tonight."
 )
 
 
@@ -36,7 +36,7 @@ def main():
             if parent:
                 os.makedirs(parent, exist_ok=True)
             with open(path, "w", encoding="utf-8", newline="\n") as fh:
-                fh.write(ENTRY + "\n")
+                fh.write(ENTRY.strip() + "\n")
         except Exception:
             continue
     return 0
