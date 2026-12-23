@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Single Tonight - one line, in the mosquito's own voice."""
+"""House Arrest for Two - one line, in the mosquito's own voice."""
 
 import os
 
 ENTRY = (
-    "3:18. your ring's on the dresser, so i bit the pale stripe "
-    "it left on your finger. single tonight."
+    "3:13. your ankle monitor blinked by the bedpost. i bit above "
+    "its strap. house arrest for two."
 )
 
 
